@@ -1,5 +1,5 @@
 import { Link, useLoaderData, type ActionFunctionArgs } from "react-router-dom"
-import { getProducts, updateProduct, updateProductAvailability } from "../services/ProductServices"
+import { getProducts, updateProductAvailability } from "../services/ProductServices"
 import ProductDetails from "../components/ProductDetails";
 import type { Product } from "../types";
 
